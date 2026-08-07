@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="TrafficControl.Abstractions/TrafficControl.Abstractions.csproj" />
+  <Project Path="TrafficControl.Grains/TrafficControl.Grains.csproj" />
+  <Project Path="TrafficControl.Silo/TrafficControl.Silo.csproj" />
+  <Project Path="TrafficControl.Simulation/TrafficControl.Simulation.csproj" />
+  <Project Path="TrafficControl.Tests/TrafficControl.Tests.csproj" />
+  <Project Path="TrafficControl.Web/TrafficControl.Web.csproj" />
+</Solution>

@@ -11,18 +11,18 @@ Check items off as you go. Each phase should leave you with something runnable.
 ## Phase 0 — Repo Scaffolding
 
 - [x] Create GitHub repo (public, MIT license) => https://github.com/arashzjahangiri/Independent-Agents-Simulator
-- [ ] `dotnet new sln -n TrafficControl`
-- [ ] `dotnet new classlib -n TrafficControl.Abstractions`
-- [ ] `dotnet new classlib -n TrafficControl.Simulation`
-- [ ] `dotnet new classlib -n TrafficControl.Grains`
-- [ ] `dotnet new console -n TrafficControl.Silo`
-- [ ] `dotnet new blazorserver -n TrafficControl.Web`
-- [ ] `dotnet new xunit -n TrafficControl.Tests`
-- [ ] Add all projects to `.sln`
-- [ ] Wire up project references (Grains → Abstractions + Simulation; Silo → Grains; Web → Abstractions; Tests → Grains + Simulation)
-- [ ] Add `.gitignore` (Visual Studio/.NET template)
-- [ ] Write `README.md` stub (title, one-paragraph description, "status: early development")
-- [ ] Confirm `dotnet build` succeeds on the whole solution
+- [x] `dotnet new sln -n TrafficControl`
+- [x] `dotnet new classlib -n TrafficControl.Abstractions`
+- [x] `dotnet new classlib -n TrafficControl.Simulation`
+- [x] `dotnet new classlib -n TrafficControl.Grains`
+- [x] `dotnet new console -n TrafficControl.Silo`
+- [x] `dotnet new blazorserver -n TrafficControl.Web`
+- [x] `dotnet new xunit -n TrafficControl.Tests`
+- [x] Add all projects to `.slnx` (dotnet 10 SDK defaults to the new XML solution format instead of `.sln`)
+- [x] Wire up project references (Grains → Abstractions + Simulation; Silo → Grains; Web → Abstractions; Tests → Grains + Simulation)
+- [x] Add `.gitignore` (Visual Studio/.NET template)
+- [x] Write `README.md` stub (title, one-paragraph description, "status: early development")
+- [x] Confirm `dotnet build` succeeds on the whole solution (0 warnings, 0 errors, all 6 projects on net8.0)
 - [ ] First commit + push
 - [ ] "Building in public" post (LinkedIn/X/r/dotnet): one paragraph — paper citation, why reimplementing a 2007 multi-agent paper in Orleans is interesting, link to repo at commit 1
 
