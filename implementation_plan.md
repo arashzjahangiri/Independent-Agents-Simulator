@@ -23,7 +23,7 @@ Check items off as you go. Each phase should leave you with something runnable.
 - [x] Add `.gitignore` (Visual Studio/.NET template)
 - [x] Write `README.md` stub (title, one-paragraph description, "status: early development")
 - [x] Confirm `dotnet build` succeeds on the whole solution (0 warnings, 0 errors, all 6 projects on net8.0)
-- [ ] First commit + push
+- [x] First commit + push
 - [ ] "Building in public" post (LinkedIn/X/r/dotnet): one paragraph — paper citation, why reimplementing a 2007 multi-agent paper in Orleans is interesting, link to repo at commit 1
 
 ---
